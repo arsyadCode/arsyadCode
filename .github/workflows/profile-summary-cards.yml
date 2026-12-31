@@ -18,7 +18,7 @@ jobs:
     timeout-minutes: 10
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       # CARDS_TOKEN (classic PAT, read:user scope) is preferred: the default
       # GITHUB_TOKEN is an app installation token, and GitHub now rejects the
@@ -38,6 +38,9 @@ jobs:
           # (1-repos-per-language and 2-most-commit-language). Notebooks are
           # committed output, not hand-written code, so they distort the split.
           EXCLUDE: "Jupyter Notebook"
+          # Only the theme the README uses. To switch themes, change this and the
+          # card URLs in README.md together.
+          THEME: tokyonight
           AUTO_PUSH: false       # committed by the step below, non-destructively
 
       # The README serves badges/followers.svg and badges/stars.svg self-hosted
