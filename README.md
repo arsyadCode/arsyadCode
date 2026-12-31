@@ -5,7 +5,7 @@
   Optional widgets that need a handle or secret are wrapped in comment
   blocks labeled OPT-IN; uncomment once configured.
   Theme: Tokyo Night (kept consistent across every card).
-  Content is grounded in the LinkedIn CV — nothing invented.
+  Content is grounded in the CV (Dec 2026) — nothing invented.
 -->
 
 <!-- ══════════════════════════ HERO / HEADER ══════════════════════════ -->
@@ -23,8 +23,8 @@
   <!-- Typing animation cycling the roles that reflect the career journey -->
   <a href="https://github.com/arsyadCode">
     <img
-      src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7AA2F7&center=true&vCenter=true&width=640&lines=AI-Focused+Software+Engineer;Data+Scientist;Technical+Writer;IT+Project+Coordinator;Researcher+%26+Lifelong+Learner"
-      alt="AI-Focused Software Engineer · Data Scientist · Technical Writer · IT Project Coordinator · Researcher & Lifelong Learner"
+      src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7AA2F7&center=true&vCenter=true&width=640&lines=AI-Focused+Software+Engineer;Data+Scientist;IT+Programmer;Technical+Writer;Researcher+%26+Lifelong+Learner"
+      alt="AI-Focused Software Engineer · Data Scientist · IT Programmer · Technical Writer · Researcher & Lifelong Learner"
     />
   </a>
 </p>
@@ -68,37 +68,37 @@
 <!-- ══════════════════════════ ABOUT ME ══════════════════════════ -->
 ## 🧭 About Me
 
-> I'm a **Computer Science graduate from Universitas Pertamina** who grew up wearing many hats —
-> data science, software engineering, technical writing, and teaching — and enjoys the place
-> where they meet. Today I work as a **Technical Writer & IT Project Coordinator**, where I ship
-> academic web systems, turn messy requirements into clear documentation, and keep users and
+> I'm a **Computer Science graduate from Universitas Pertamina** (Cum Laude) who grew up wearing many
+> hats — data science, software engineering, technical writing, and teaching — and enjoys the place
+> where they meet. Today I work as an **IT Programmer & Technical Writer**, where I build academic
+> information systems, turn messy requirements into clear specifications, and keep users and
 > developers speaking the same language. I'm curious by default, happiest on a team, and
 > motivated by a simple idea: build things that genuinely help people.
 
 <table>
   <tr>
     <td>💼</td><td><b>Now</b></td>
-    <td>Technical Writer &amp; IT Project Coordinator @ Universitas Pertamina</td>
+    <td>IT Programmer &amp; Technical Writer @ Universitas Pertamina</td>
   </tr>
   <tr>
     <td>🔬</td><td><b>Focus</b></td>
-    <td>AI &amp; Data Science · Web App Development · Technical Writing · Applied Research</td>
+    <td>AI &amp; Data Science · LLM Agent Workflows · Web App Development · QA &amp; Technical Writing · Applied Research</td>
   </tr>
   <tr>
     <td>🎓</td><td><b>Education</b></td>
-    <td>B.Cs. in Computer Science, Universitas Pertamina (2019 – 2023)</td>
+    <td>B.Cs. in Computer Science, Universitas Pertamina (2019 – 2023) · GPA 3.86/4.00, <em>Cum Laude</em></td>
   </tr>
   <tr>
     <td>🏆</td><td><b>Highlights</b></td>
-    <td>Bangkit ML — <em>Graduated with Distinction</em> · TensorFlow Developer Certified · DQLab Tetris Awardee (153 of 8,978)</td>
+    <td>Google AI Professional Certificate (2026) · 4 co-authored publications · National Gold Medals in Informatics (2023) &amp; Computer Science (2021) · Bangkit ML — <em>Graduated with Distinction</em></td>
   </tr>
   <tr>
     <td>🗣️</td><td><b>Languages</b></td>
-    <td>Bahasa Indonesia (native) · English (professional working)</td>
+    <td>Bahasa Indonesia (native) · English (upper intermediate, CEFR B2) · Arabic (beginner)</td>
   </tr>
   <tr>
     <td>📍</td><td><b>Based in</b></td>
-    <td>Bandar Lampung, Indonesia 🇮🇩</td>
+    <td>South Jakarta, Indonesia 🇮🇩</td>
   </tr>
   <tr>
     <td>⚡</td><td><b>Fun fact</b></td>
@@ -132,6 +132,16 @@
       <img src="https://img.shields.io/badge/TensorFlow%20Lite-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow Lite" />
       <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
       <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV" />
+    </td>
+  </tr>
+  <tr>
+    <td valign="top"><b>🧩 AI Engineering</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude Code" />
+      <img src="https://img.shields.io/badge/Model%20Context%20Protocol-000000?style=flat-square&logo=modelcontextprotocol&logoColor=white" alt="Model Context Protocol (MCP)" />
+      <img src="https://img.shields.io/badge/Custom%20Agent%20Skills-bb9af7?style=flat-square" alt="Custom Agent Skills" />
+      <img src="https://img.shields.io/badge/LLM%20Workflow%20Design-7aa2f7?style=flat-square" alt="LLM Workflow Design" />
+      <img src="https://img.shields.io/badge/Prompt%20Engineering-9ece6a?style=flat-square" alt="Prompt Engineering" />
     </td>
   </tr>
   <tr>
@@ -181,6 +191,7 @@
     <td>
       <img src="./badges/tech-writing.svg" alt="Technical Writing" />
       <img src="https://img.shields.io/badge/Markdown-000000?style=flat-square&logo=markdown&logoColor=white" alt="Markdown" />
+      <img src="https://img.shields.io/badge/LaTeX-008080?style=flat-square&logo=latex&logoColor=white" alt="LaTeX" />
       <img src="./badges/qa.svg" alt="QA" />
       <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white" alt="Postman" />
       <img src="https://img.shields.io/badge/Notion-000000?style=flat-square&logo=notion&logoColor=white" alt="Notion" />
@@ -191,26 +202,21 @@
 <!-- ══════════════════════════ PROFESSIONAL EXPERIENCE ══════════════════════════ -->
 ## 💼 Professional Experience
 
-**Technical Writer &amp; IT Project Coordinator** — Universitas Pertamina  
-`Sep 2025 – Present` · South Jakarta, Indonesia
-- Create and maintain user-focused documentation — feature guides and video tutorials — for the university's information systems.
-- Serve as the primary liaison between users and the development team: gathering feedback, triaging issues, and communicating clear bug reports.
-- Partner with stakeholders to define requirements for new website development, and report on system performance and user-feedback trends.
+**IT Programmer &amp; Technical Writer** — Universitas Pertamina  
+`May 2024 – Present` · South Jakarta, Indonesia
+- Develop, enhance, and maintain academic information systems — software features, system integration, and business-process automation.
+- Translate stakeholder requirements into technical specifications, Technical Requirement Documents (TRDs), business-process diagrams, and user manuals.
+- Plan and execute User Acceptance Testing (UAT): test scenarios, functional validation, issue tracking, and improvement recommendations.
+- Apply AI-assisted engineering workflows to software development, quality assurance, and technical documentation.
 - Mentor and coordinate student interns toward deliverables that meet requirements.
+- Selected client delivery: a production-forecasting web app for **Pertamina Hulu Mahakam** (Plotly Dash + Panel + ML), SEG-Y/LAS file integration into **MetaDB** for **Geodwipa Teknika Nusantara** (TypeScript + React), Digital Twin QA and user manual for **Pertamina Digital Hub**, and MESA software deployment for **Kangean Energy Indonesia**.
 
-**Programmer &amp; IT Project Coordinator** — Universitas Pertamina  
-`May 2024 – Sep 2025` · South Jakarta, Indonesia
-- Led development of the Academic Information Website and quality assurance for the **SIAKUPer** academic system.
-- Designed and shipped software for data analysis, system integration, and process automation.
-- Bridged student teams, faculty, and stakeholders while overseeing execution and QA.
-- Selected client delivery: a production-forecasting web app for **Pertamina Hulu Mahakam** (Plotly Dash + Panel + ML), SEG-Y/LAS well-log integration into **MetaDB** for **Geodwipa Teknika Nusantara** (TypeScript + React), and MESA software deployment for **Kangean Energy Indonesia**.
-
-**Student Intern** — SLB (Schlumberger)  
+**Student Intern, Production &amp; Drilling Technology Engineering** — SLB (Schlumberger)  
 `Jul 2023 – Dec 2023` · Jakarta, Indonesia
 - Built programs, automation, and reports across the Production and Drilling scope.
 
 **Machine Learning Mentor** — Bangkit Academy (Google · Tokopedia · Gojek · Traveloka)  
-`Feb 2023 – Jul 2023`
+`Feb 2023 – Aug 2023`
 - Guided 24 students through daily progress, study groups, and instructor support (MBKM – Kampus Merdeka).
 
 **Laboratory Teaching Assistant, Machine Learning** — Universitas Pertamina  
@@ -218,16 +224,17 @@
 - Taught machine learning in practice; designed and graded student assignments.
 
 <details>
-  <summary><b>Earlier roles — teaching, tutoring &amp; authoring (2019 – 2022)</b></summary>
+  <summary><b>Earlier roles — research, teaching, authoring &amp; leadership (2019 – 2023)</b></summary>
 
 <br/>
 
 - **Assistant Lecturer** — Energy Modelling &amp; Numerical Method · *Jan – Jul 2022*
 - **Assistant Lecturer** — Calculus I · *Oct 2021 – Jan 2022*
 - **Book Author** — *Diktat Perkuliahan Kalkulus I* (2021) and *Kalkulus II* (2020 – 2021)
-- **Research Assistant** — co-wrote research papers and advised on implementation ideas · *Feb 2020 – Feb 2021*
+- **Research Assistant** — co-wrote research papers and advised on implementation ideas · *Feb 2020 – Feb 2021 &amp; Dec 2021 – Jun 2023*
 - **Peer Tutor** — 12 subjects incl. Calculus, OOP (Java), Numerical Methods, Intro to Data Science &amp; AI · *Sep 2019 – Jan 2022*
 - **Head of Achievement Development Division** — HIMIK, CS Student Association · *Aug 2020 – Aug 2021*
+- **Head of Cadre Development Division; Majelis Syura** — MIRAI UP · *Feb 2021 – Jun 2023*
 
 </details>
 
@@ -244,6 +251,15 @@
     </tr>
   </thead>
   <tbody>
+    <tr>
+      <td><b>AI Workflow Automation</b><br/><sub>Custom LLM agent skills</sub></td>
+      <td>Agent skills that extend Claude Code with repeatable workflows: a bilingual academic-research pipeline with safeguards against fabricated references, credential detection, and scheduled knowledge-base maintenance.</td>
+      <td>
+        <img src="https://img.shields.io/badge/-Claude%20Code-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude Code" />
+        <img src="https://img.shields.io/badge/-MCP-000000?style=flat-square&logo=modelcontextprotocol&logoColor=white" alt="MCP" />
+      </td>
+      <td align="center"><img src="https://img.shields.io/badge/Independent-8957e5?style=flat-square" alt="Independent" /></td>
+    </tr>
     <tr>
       <td><b>DCA Production Forecasting</b><br/><sub>Pertamina Hulu Mahakam</sub></td>
       <td>Web app for Decline Curve Analysis — model development, ML integration, and interactive result visualization.</td>
@@ -275,24 +291,24 @@
     </tr>
     <tr>
       <td><b>SIAKUPer QA</b><br/><sub>Universitas Pertamina</sub></td>
-      <td>Designed and executed comprehensive test cases validating the academic information system against business requirements.</td>
+      <td>Evaluated the results of 517 test cases against business requirements for a microservices-based academic information system, informing issue resolution and release decisions.</td>
       <td>
         <img src="./badges/qa-testing.svg" alt="QA" />
       </td>
       <td align="center"><img src="https://img.shields.io/badge/Professional-0969da?style=flat-square" alt="Professional" /></td>
     </tr>
     <tr>
-      <td><a href="https://github.com/arsyadCode/crop-yield-nowcasting"><b>Crop Yield Nowcasting</b></a></td>
-      <td>Data-science pipeline for near-real-time crop yield estimation.</td>
+      <td><b>Digital Twin QA &amp; Documentation</b><br/><sub>Pertamina Digital Hub</sub></td>
+      <td>Prepared expected-output snapshots for 55 test-case scenarios and wrote a comprehensive user manual.</td>
       <td>
-        <img src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Py" />
-        <img src="https://img.shields.io/badge/-scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="sklearn" />
+        <img src="./badges/qa-testing.svg" alt="QA" />
+        <img src="./badges/tech-writing.svg" alt="Technical Writing" />
       </td>
-      <td align="center"><img src="https://img.shields.io/badge/Research-d29922?style=flat-square" alt="Research" /></td>
+      <td align="center"><img src="https://img.shields.io/badge/Professional-0969da?style=flat-square" alt="Professional" /></td>
     </tr>
     <tr>
-      <td><a href="https://github.com/arsyadCode/ProjekTA_UPERESEARCH"><b>Undergraduate Thesis</b></a></td>
-      <td>Final research project (UPER) — ML-driven analysis and modeling.</td>
+      <td><a href="https://github.com/arsyadCode/My_Thesis"><b>Greenhouse Gas Keyword Analysis</b></a><br/><sub>Undergraduate thesis</sub></td>
+      <td>Text mining, K-Means clustering, and Luhn's theory to surface the keywords most relevant to greenhouse gas factors in Indonesia.</td>
       <td>
         <img src="https://img.shields.io/badge/-Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter" />
         <img src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Py" />
@@ -309,33 +325,38 @@
 
 <table>
   <thead>
-    <tr><th align="left">Title</th><th align="center">Type</th></tr>
+    <tr><th align="left">Title</th><th align="center">Year</th><th align="center">Type</th></tr>
   </thead>
   <tbody>
     <tr>
-      <td>Utilization of Artificial Intelligence as Pattern Recognition and Optimization in Gas Lift Operation</td>
+      <td><a href="https://doi.org/10.1063/5.0209077">Utilization of Artificial Intelligent as Pattern Recognition and Optimization in Gas Lift Operation</a><br/><sub>AIP Conference Proceedings, 3076</sub></td>
+      <td align="center">2024</td>
       <td align="center"><img src="https://img.shields.io/badge/Paper-7aa2f7?style=flat-square" alt="Paper" /></td>
     </tr>
     <tr>
-      <td>A Mathematical Modelling in Energy Measurement — Production of Water Tap Flow</td>
+      <td><a href="https://doi.org/10.4108/eai.23-11-2022.2338880">Predicting Coal Quality Using Decision Tree Algorithm</a><br/><sub>Proc. ICO-SEID 2022, EAI</sub></td>
+      <td align="center">2023</td>
       <td align="center"><img src="https://img.shields.io/badge/Paper-7aa2f7?style=flat-square" alt="Paper" /></td>
     </tr>
     <tr>
-      <td>Predicting Coal Quality Using Decision Tree Algorithm</td>
+      <td><a href="https://doi.org/10.57102/jsis.v1i1.18">Revealing Insights Through Exploratory Data Analysis on Earthquake Dataset</a><br/><sub>Journal of Science and Informatics for Society (JSIS), 1(1)</sub></td>
+      <td align="center">2023</td>
       <td align="center"><img src="https://img.shields.io/badge/Paper-7aa2f7?style=flat-square" alt="Paper" /></td>
     </tr>
     <tr>
-      <td>Revealing Insights Through Exploratory Data Analysis on Earthquake Dataset</td>
+      <td><a href="https://doi.org/10.57102/jsis.v1i1.24">A Mathematical Modelling in Energy Measurement Production of Water Tap Flow</a><br/><sub>Journal of Science and Informatics for Society (JSIS), 1(1)</sub></td>
+      <td align="center">2023</td>
       <td align="center"><img src="https://img.shields.io/badge/Paper-7aa2f7?style=flat-square" alt="Paper" /></td>
     </tr>
     <tr>
       <td><em>Diktat Perkuliahan Kalkulus I</em> &amp; <em>Kalkulus II</em> — university lecture books</td>
+      <td align="center">2021</td>
       <td align="center"><img src="https://img.shields.io/badge/Book-bb9af7?style=flat-square" alt="Book" /></td>
     </tr>
   </tbody>
 </table>
 
-<p align="center"><sub>Selected works. Reach out on <a href="https://www.linkedin.com/in/kmarsyad/">LinkedIn</a> for full texts and details.</sub></p>
+<p align="center"><sub>Reach out on <a href="https://www.linkedin.com/in/kmarsyad/">LinkedIn</a> for full texts and details.</sub></p>
 
 <!-- ══════════════════════════ CAREER TIMELINE ══════════════════════════ -->
 ## 🧗 Career Timeline
@@ -358,24 +379,29 @@
     <td>🧑‍🏫 Teaching &amp; Leadership</td>
   </tr>
   <tr>
+    <td align="center">2021</td>
+    <td>Gold Medal, Computer Science — Kompetisi Sains Indonesia · First &amp; Favorite Winner, Photography — PYC International Energy Conference</td>
+    <td>🏆 Growth</td>
+  </tr>
+  <tr>
     <td align="center">2022</td>
-    <td>Bangkit ML — <em>Graduated with Distinction</em> · DQLab Tetris Awardee (153 / 8,978) · TensorFlow Developer Certified</td>
+    <td>Bangkit ML — <em>Graduated with Distinction</em> · Third Winner, Schlumberger Agora Hackathon · DQLab Tetris Awardee (153 / 8,978)</td>
     <td>🏆 Growth</td>
   </tr>
   <tr>
     <td align="center">2023</td>
-    <td>Graduated B.Cs. · Intern @ SLB (Schlumberger) · ML Mentor @ Bangkit · ML Lab Teaching Assistant</td>
+    <td>Graduated B.Cs., <em>Cum Laude</em> · Gold Medal, Informatics — Olimpiade Nasional MIPA dan Bahasa · Intern @ SLB · ML Mentor @ Bangkit · 3 papers published</td>
     <td>🚀 Launch</td>
   </tr>
   <tr>
     <td align="center">2024</td>
-    <td>Programmer &amp; IT Project Coordinator @ Universitas Pertamina</td>
+    <td>IT Programmer &amp; Technical Writer @ Universitas Pertamina <em>(present)</em> · Gas-lift AI paper in AIP Conference Proceedings</td>
     <td>💼 Experience</td>
   </tr>
   <tr>
-    <td align="center">2025</td>
-    <td>Technical Writer &amp; IT Project Coordinator @ Universitas Pertamina <em>(present)</em></td>
-    <td>💼 Experience</td>
+    <td align="center">2026</td>
+    <td>Earned the Google AI Professional Certificate</td>
+    <td>📜 Certification</td>
   </tr>
 </table>
 
@@ -387,19 +413,20 @@
     <td valign="top" width="50%">
       <h4>🏆 Awards &amp; Honors</h4>
       <ul>
-        <li>First Winner — Mathematics Category</li>
-        <li>Finalist &amp; Silver Medalist — Mathematics, Science &amp; Technology</li>
-        <li>Second Winner — Prakarya, West Sumatra Regional</li>
-        <li>Third Winner — Essay Competition</li>
-        <li>Credit Level Awardee — Class H</li>
+        <li>🥇 Gold (Informatics) &amp; 🥉 Bronze (Astronomy) — Olimpiade Nasional MIPA dan Bahasa, 2023</li>
+        <li>🥇 Gold (Computer Science) — Kompetisi Sains Indonesia, 2021</li>
+        <li>🥉 Bronze (Computer Science) — POSI Science Competition, 2021</li>
+        <li>🥈 Silver Medalist &amp; Finalist — Olimpiade Penelitian Siswa Indonesia, 2018</li>
+        <li>Cum Laude &amp; one of the Best Graduates — Universitas Pertamina, 2023</li>
       </ul>
     </td>
     <td valign="top" width="50%">
       <h4>🥇 Competitions &amp; Programs</h4>
       <ul>
-        <li>Bangkit ML — Graduated with Distinction · Top 53 Capstone</li>
-        <li>DQLab Tetris Data Analytics — Awardee (153 of 8,978)</li>
-        <li>Shopee Code League 2020 — Participant (Student)</li>
+        <li>Third Winner — Schlumberger Agora Hackathon, Smart Production Operations, 2022</li>
+        <li>First &amp; Favorite Winner (Photography) · Top 10 Finalist (Paper) — PYC International Energy Conference, 2021</li>
+        <li>Bangkit ML — Graduated with Distinction · Top 53 Capstone, 2022</li>
+        <li>DQLab Tetris Data Analytics — Scholarship Awardee (153 of 8,978), 2022</li>
       </ul>
     </td>
   </tr>
@@ -407,6 +434,7 @@
     <td valign="top">
       <h4>📜 Certifications</h4>
       <ul>
+        <li><b>Google AI Professional Certificate</b> — Google, July 2026</li>
         <li>DeepLearning.AI TensorFlow Developer Specialization</li>
         <li>TensorFlow Developer Certificate (2022 – 2025)</li>
         <li>Bangkit Academy — Machine Learning Path</li>
@@ -416,9 +444,10 @@
       <h4>🎤 Leadership &amp; Community</h4>
       <ul>
         <li>Head of Achievement Development Division — HIMIK</li>
+        <li>Head of Cadre Development Division; Majelis Syura — MIRAI UP</li>
         <li>ML Mentor @ Bangkit — guided 24 students</li>
         <li>Public Speaker — ~300 participants (writing &amp; research)</li>
-        <li>Volunteer educator — Temani Aku Untuk Belajar · MIRAI UP</li>
+        <li>Volunteer educator — Temani Aku Untuk Belajar</li>
       </ul>
     </td>
   </tr>
@@ -501,7 +530,9 @@
   <img src="https://img.shields.io/badge/MLOps-7dcfff?style=for-the-badge" alt="MLOps" />
   <img src="https://img.shields.io/badge/Big%20Data-9ece6a?style=for-the-badge" alt="Big Data" />
   <img src="https://img.shields.io/badge/AI%20Automation-e0af68?style=for-the-badge" alt="Automation" />
-  <img src="https://img.shields.io/badge/Digital%20Transformation-f7768e?style=for-the-badge" alt="Digital Transformation" />
+  <img src="https://img.shields.io/badge/Computational%20Science-f7768e?style=for-the-badge" alt="Computational Science" />
+  <img src="https://img.shields.io/badge/Industrial%20AI-7aa2f7?style=for-the-badge" alt="Industrial AI" />
+  <img src="https://img.shields.io/badge/Energy%20Informatics-bb9af7?style=for-the-badge" alt="Energy Informatics" />
 </p>
 
 <!-- ══════════════════════════ NOW / CURRENT FOCUS ══════════════════════════ -->
@@ -510,7 +541,7 @@
 <table>
   <tr>
     <td>💼 <b>Working on</b></td>
-    <td>Documentation, academic web systems &amp; automation as Technical Writer &amp; IT Project Coordinator</td>
+    <td>Academic information systems, UAT &amp; technical documentation as IT Programmer &amp; Technical Writer</td>
   </tr>
   <tr>
     <td>📚 <b>Learning</b></td>
@@ -518,7 +549,7 @@
   </tr>
   <tr>
     <td>🧪 <b>Exploring</b></td>
-    <td>Applied ML for real-world impact — accessibility, energy, and digital transformation</td>
+    <td>Applied ML for real-world impact — industrial AI, energy informatics, and accessibility</td>
   </tr>
   <tr>
     <td>🎯 <b>Long-term goal</b></td>
@@ -536,11 +567,6 @@
 - 📫 **Reach me:** [LinkedIn](https://www.linkedin.com/in/kmarsyad/) · [Email](mailto:muhammadarsyadv1@gmail.com) · [Portfolio](https://kmarsyad-portfolio.netlify.app/)
 
 <!-- ══════════════════════════ OPTIONAL PREMIUM WIDGETS (OPT-IN) ══════════════════════════ -->
-<details>
-  <summary>✨ <b>Optional widgets</b> (enable once you add the required handle/secret)</summary>
-
-<br/>
-
 <!-- OPT-IN: WakaTime — sign up at wakatime.com, connect your editor, set profile to public,
      then uncomment. Replace USERNAME with your WakaTime username.
 <p align="center">
@@ -586,10 +612,6 @@
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Quote" />
 </p>
 -->
-
-_These are commented out so nothing renders broken. Uncomment a block after adding its handle/secret._
-
-</details>
 
 <!-- ══════════════════════════ CONTACT FOOTER ══════════════════════════ -->
 ## 📫 Let's Connect
